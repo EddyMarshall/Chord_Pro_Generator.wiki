@@ -35,7 +35,7 @@
 * Users index -> Mike
 
 ## Day 5
-* &rarr
+* &rarr;
 * 
 * 
 * 
