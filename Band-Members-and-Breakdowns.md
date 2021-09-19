@@ -5,9 +5,13 @@
 * Amin Babar
 * Eddy Marshall
 
-User auth 
-     login -> Mike
+
+Sunday 
+User auth &rarr Mike
+
      redirect to home
+
+
 
 Home page 
      User info component -> Amin
@@ -22,7 +26,8 @@ Song show page
      User follow button CD -> Evan
      The song show page IS the song edit if it is user's song -> Evan
 
-
+seed database
+     Mike
 
 
 
