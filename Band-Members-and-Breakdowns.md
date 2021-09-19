@@ -16,25 +16,25 @@
  
 
 
-## Day 2
+## Day Two
 * User Auth &rarr; Amin
 * Song &rarr; Eddy
 * Peer-Reviews &rarr; Evan
 * Splash page components &rarr; Mike
 
-## Day 3
+## Day Three
 * User bio CSS &rarr; Amin
 * User song index &rarr; Eddy
 * Create Song Form &rarr; Evan
 * Song Show Page &rarr; Mike
 
-## Day 4
+## Day Four
 * Song edit &rarr; Eddy
 * Likes & Saves &rarr; Amin
 * Follow &rarr; Evan
 * Users index &rarr; Mike
 
-## Day 5
+## Day Five
 * Incorporating song edit into song show &rarr; Evan
 * Seed Database &rarr; Eddy
 * Production README &rarr; Mike
