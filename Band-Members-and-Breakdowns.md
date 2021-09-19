@@ -1,6 +1,6 @@
 # Group members
 
-* Eddy Marshall (Lead Singer) (team leader)
+* [Eddy Marshall](https://github.com/EddyMarshall) (Lead Singer) (team leader)
 * Mike Schnall Lead guitarist (frontend developer)
 * Evan Czako Bass Player (Debugger)
 * Amin Babar Drummer (Backend Developer)
