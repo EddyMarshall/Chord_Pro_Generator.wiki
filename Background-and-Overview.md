@@ -6,6 +6,4 @@ generate templates upon which musicians can build their own unique masterpieces.
 
 + [Functionality and MVP](Functionality-and-MVP)
 + [Technologies and Technical Challenges](database-schema)
-+ [Band Members and Breakdowns]()
-+ [Frontend Routes and Components](frontend-routes-and-components)
-+ [Backend Routes](backend-routes)
++ [Band Members and Breakdowns](Band-Members-and-Breakdowns)
