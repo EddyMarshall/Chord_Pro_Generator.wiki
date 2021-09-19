@@ -24,7 +24,7 @@ and delete.
 
 
 ## 4. Likes and Saves 
-* Users can save stories written by other users and see who saved their stories.
+* Users can save stories written by other users and see who saved their songs.
 * Saved songs will be shown under the repertoire on the user's own profile page.
 
 ## 5. Responses 
