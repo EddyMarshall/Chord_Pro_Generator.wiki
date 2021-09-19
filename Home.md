@@ -1,6 +1,8 @@
 Welcome To Chord Pro Generator Wiki!
 
-# TwoFacedBook Proposal
+Chord Pro Generator is a songwriting app that provides a road map for 
+songwriters who are looking to write their next hit single! The app will
+generate templates upon which musicians can build their own unique masterpieces.
 
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
