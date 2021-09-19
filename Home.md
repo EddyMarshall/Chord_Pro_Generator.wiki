@@ -16,7 +16,7 @@ songwriters who are looking for a road map to write their next hit single.
 ## 3. Songs 
 * Full CRUD of songs
     - Users will be able to choose from a plethora of different options: 
-fully random, all diatonic, secondary dominant, extended chords, and many more!
+fully random, all diatonic, secondary dominant, extended chords, resolutions, and many more!
     - The website will then generate a chord progression that the user can save, edit, share,
 and delete.
 
