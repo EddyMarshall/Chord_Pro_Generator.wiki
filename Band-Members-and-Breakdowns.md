@@ -8,7 +8,7 @@
 
 ## Sunday
 * MVPs and Functionality -> Eddy
-* User auth &#8594 Mike
+* User auth <Right> <Right> Mike
 * 
 
 
