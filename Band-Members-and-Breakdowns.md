@@ -6,10 +6,8 @@
 * Eddy Marshall
 
 
-Sunday 
-User auth &rarr Mike
-
-     redirect to home
+## Sunday
+* User auth &rightarrow Mike
 
 
 
