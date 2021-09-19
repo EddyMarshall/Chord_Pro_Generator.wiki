@@ -5,7 +5,7 @@ songwriters who are looking to write their next hit single! The app will
 generate templates upon which musicians can build their own unique masterpieces.
 
 + [Functionality and MVP](Functionality-and-MVP)
-+ [Database Schema](database-schema)
-+ [Sample State](sample-state)
++ [Technologies and Technical Challenges](database-schema)
++ [Band Members and Breakdowns]()
 + [Frontend Routes and Components](frontend-routes-and-components)
 + [Backend Routes](backend-routes)
