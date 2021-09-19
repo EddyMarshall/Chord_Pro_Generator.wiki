@@ -1,20 +1,47 @@
 # Group members
 
-* Mike Schnall
-* Evan Czako
-* Amin Babar
-* Eddy Marshall
+* Eddy Marshall (Lead Singer) (team leader)
+* Mike Schnall Lead guitarist (frontend developer)
+* Evan Czako Bass Player (Debugger)
+* Amin Babar Drummer (Backend Developer)
 
 
-## Sunday
+
+## Day One
 * MVPs and Functionality -> Eddy
-* User auth <Right> <Right> Mike
+* Frontend Routes -> Amin
+* Backend Routes -> Evan
+* Sample State -> Mike
+* Database Schema -> Eddy
+ 
+
+
+## Day 2
+* User Auth -> Amin
+* Song -> Eddy
+* Peer-Reviews -> Evan
+* Splash page components -> Mike
+
+## Day 3
+* User bio CSS -> Amin
+* User song index -> Eddy
+* Create Song Form -> Evan
+* Song Show Page -> Mike
+
+## Day 4
+* Song edit -> Eddy
+* Likes & Saves -> Amin
+* Follow -> Evan
+* Users index -> Mike
+
+## Day 5
+* &rarr
+* 
+* 
 * 
 
-
-
 Home page 
-     User info component -> Amin
+     User info component 
      User song index (repertoire) -> Eddy
      Song building form -> Evan
 
